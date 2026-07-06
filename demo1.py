@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from pymongo import MongoClient
 
-mongo_url="mongodb+srv://s3870172_db_user:QkgdsYXdr4GpOgrG@cluster0.lxcocy9.mongodb.net/?appName=Cluster0"
+mongo_url=""
 client=MongoClient(mongo_url)
 db=client['sample_mflix']
 theaters_collection=db['theaters']
